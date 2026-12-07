@@ -34,7 +34,7 @@ jobs:
           path: pull-request
 
       - name: PR-B marker (proves PR version of ci.yaml runs)
-        run: echo "PR-B-MARKER: this step exists only in the PR copy of ci.yaml"
+        run: echo "PR-B-MARKER - this step exists only in the PR copy of ci.yaml"
 
       - name: Checkout base branch
         uses: actions/checkout@v5
